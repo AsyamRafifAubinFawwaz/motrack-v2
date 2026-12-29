@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "audit-ai-design-slop": {
+      "source": "mengto/skills",
+      "sourceType": "github",
+      "skillPath": "agent-skills/ui/audit-ai-design-slop/SKILL.md",
+      "computedHash": "79b57b3916bae97dc1b35f3add316d02f4468de97fe79d115f8dc25993c4347e"
+    },
+    "slop-design": {
+      "source": "iky-art/no-ai-slop-web",
+      "sourceType": "github",
+      "skillPath": "skills/slop-design/SKILL.md",
+      "computedHash": "ac5a64f034461344f736984bef0f350fa1f9ba5da206cae3a8694c055c929afd"
+    },
+    "web-design-reviewer": {
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "skillPath": "skills/web-design-reviewer/SKILL.md",
+      "computedHash": "4a05e32553a1dc916ee4f68f709d478c17de6b8ce184932f56f2b8646f3d4986"
+    }
+  }
+}

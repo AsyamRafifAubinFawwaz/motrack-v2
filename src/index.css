@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-darkest: #111235;
+  --color-brand-dark: #1A1C4F;
+  --color-brand: #222569;
+  --color-brand-accent: #4EDFD2;
+  --color-brand-accent-dark: #2EBFAF;
+  --color-brand-surface: #F3F4F6;
+
+  --color-success: #10B981;
+  --color-success-text: #047857;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+  --color-danger-text: #DC2626;
+
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --shadow-card: 0 1px 3px 0 rgba(34, 37, 105, 0.06), 0 1px 2px -1px rgba(34, 37, 105, 0.05);
+  --shadow-card-hover: 0 6px 20px 0 rgba(34, 37, 105, 0.12);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+  }
+
+  body {
+    @apply font-sans text-neutral-900 bg-white antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 min-h-[44px]
+           bg-brand text-white font-semibold px-6 py-3 rounded-xl
+           hover:bg-brand-dark active:opacity-95
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent focus-visible:ring-offset-2
+           disabled:opacity-50 disabled:cursor-not-allowed
+           transition-colors duration-200 cursor-pointer;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 min-h-[44px]
+           bg-white border border-brand text-brand font-semibold px-6 py-3 rounded-xl
+           hover:bg-brand-surface active:bg-neutral-200/70
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent focus-visible:ring-offset-2
+           disabled:opacity-50 disabled:cursor-not-allowed
+           transition-colors duration-200 cursor-pointer;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 min-h-[44px]
+           bg-brand-accent text-brand-darkest font-semibold px-6 py-3 rounded-xl
+           hover:bg-brand-accent-dark active:opacity-95
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-brand-darkest
+           disabled:opacity-50 disabled:cursor-not-allowed
+           transition-colors duration-200 cursor-pointer;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl p-6 border border-neutral-200
+           shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-card-hover)]
+           transition-shadow duration-200;
+  }
+
+  .pricing-card {
+    @apply bg-white rounded-[2.2rem] p-7 border border-neutral-200
+           shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-card-hover)]
+           transition-shadow duration-200 divide-y divide-neutral-100 relative;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1.5 text-xs font-semibold
+           px-3 py-1 rounded-full bg-brand-surface text-brand-dark;
+  }
+
+  .badge-warning {
+    @apply inline-flex items-center gap-1.5 text-xs font-semibold
+           px-3 py-1 rounded-full bg-warning text-neutral-900;
+  }
+
+  .section {
+    @apply py-16 md:py-24 px-4 sm:px-6;
+  }
+
+  .container-main {
+    @apply max-w-6xl mx-auto;
+  }
+
+  .section-heading {
+    @apply text-2xl sm:text-3xl md:text-4xl font-bold text-neutral-900 text-center mb-3;
+  }
+
+  .section-subheading {
+    @apply text-[15px] md:text-base text-neutral-500 text-center max-w-2xl mx-auto mb-12 leading-relaxed;
+  }
+}
